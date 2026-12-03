@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="myDiv">
+      <button id="myButton">Click Me!</button>
+    </div>
+
+    <script>
+      document
+        .getElementById("myButton")
+        .addEventListener("click", function (event) {
+          alert("Button Clicked");
+        //   To stop event bublbling
+          event.stopPropagation();
+        });
+      document
+        .getElementById("myDiv")
+        .addEventListener("click", function (event) {
+          alert("Div Clicked");
+        });
+    </script>
+  </body>
+</html>
